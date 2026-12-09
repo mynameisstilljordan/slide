@@ -8,7 +8,7 @@ Slidelock: Tilt Block Puzzle
 
 ## Short description (max 80)
 
-Tilt the board, slide every block home. A new daily puzzle for everyone.
+Tilt the board, slide every block home. One daily puzzle for everyone.
 
 ## Full description
 
