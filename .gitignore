@@ -1,0 +1,70 @@
+# Unity generated
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/.utmp/
+
+# Asset store tools
+/[Aa]ssets/AssetStoreTools*
+
+# IDE / generated project files
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.sln.DotSettings.user
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Crash reports / builds
+sysinfo.txt
+crashlytics-buildid.txt
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# Gradle / Android
+.gradle/
+/[Aa]ssets/[Pp]lugins/[Aa]ndroid/gradleOut*
+
+# Secrets
+*.keystore
+*.jks
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+*.slnx
+
+# MCP capture output
+/Assets/Screenshots/
+/Assets/Screenshots.meta
+
+__pycache__/
+
+/Builds/
+
+# Local scratch
+/Screenshots/
