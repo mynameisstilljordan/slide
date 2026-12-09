@@ -13,7 +13,7 @@ public static class GameSession
     public const string GameName = "Slidelock";
     /// <summary>The Play listing keeps its original, already-approved package id.</summary>
     public const string StoreUrl = "https://play.google.com/store/apps/details?id=com.totem.slide";
-    public const string PrivacyUrl = "https://github.com/mynameisstilljordan/slide/blob/main/PRIVACY.md";
+    public const string PrivacyUrl = "https://moonvibe.io/privacy#slidelock";
 }
 
 /// <summary>Daily puzzle results and streak, kept in PlayerPrefs, keyed by local calendar date.</summary>

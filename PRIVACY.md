@@ -1,5 +1,7 @@
 # Slidelock privacy policy
 
+> The official, current policy is at **https://moonvibe.io/privacy#slidelock**. This copy is kept for reference.
+
 _Last updated: 8 December 2026_
 
 Slidelock is a puzzle game that plays offline. The game itself collects nothing about you. It shows ads from Google AdMob, and those ads collect some data, as described below. You can remove the ads with a one-time purchase, the Supporter Pack.

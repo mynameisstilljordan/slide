@@ -48,11 +48,11 @@ Puzzle. Tags: logic, brain, block, sliding, daily, minimal.
 - Icon 512 x 512: `Store/icon_512.png`
 - Feature graphic 1024 x 500: `Store/feature_graphic.png`
 - Screenshots 1080 x 1920 (upload in this order): `Store/screenshots/1_gameplay.png` ... `6_home.png`, framed with headlines. Unframed captures in `Store/screenshots/raw/`. Both made by `Tools/make_store.py`, which also draws the feature graphic.
-- Privacy policy URL: https://github.com/mynameisstilljordan/slide/blob/main/PRIVACY.md
+- Privacy policy URL: https://moonvibe.io/privacy#slidelock
 
 ## Data safety form
 
-Answer for the AdMob SDK (the game itself collects nothing). Matches PRIVACY.md.
+Answer for the AdMob SDK (the game itself collects nothing). Matches the Slidelock section of https://moonvibe.io/privacy.
 
 - Contains ads: **Yes**.
 - Data collected and shared (by the AdMob SDK, for advertising, analytics and fraud prevention):
